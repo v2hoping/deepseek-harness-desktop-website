@@ -1,0 +1,5 @@
+# Cloudflare Pages 重定向规则。
+# 保留原站的 /api/downloads/* 下载路径，指向安装包直链。
+# 改版本号时记得同步 lib/downloads.ts。
+/api/downloads/mac      https://modelscope.cn/models/v2hoping/deepseek-harness-desktop/resolve/master/DeepSeek-Harness-0.1.0-arm64.dmg  302
+/api/downloads/windows  https://modelscope.cn/models/v2hoping/deepseek-harness-desktop/resolve/master/DeepSeek-Harness-0.1.0-x64.exe    302
